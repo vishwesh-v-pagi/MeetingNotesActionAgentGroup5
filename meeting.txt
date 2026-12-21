@@ -1,7 +1,311 @@
-Marketing meeting - August 24
+**Project Meeting - December 21**
 
-Arya will prepare the campaign proposal by September 1.
+**Project:** AI-Powered Customer Feedback Analysis System
 
-Rahul will create the landing page.
+**Vishwesh:** Alright guys, let's start. We need to finish the customer feedback analysis project before the final review. Let's go through what's completed and what's still pending. Greeshwanth, how's the backend coming along?
 
-The team will review the campaign results next Friday.
+**Greeshwanth:** The FastAPI backend is mostly ready. I've completed the basic endpoints, but the feedback analysis API still needs some testing.
+
+**Vishwesh:** Okay, when can you finish the testing?
+
+**Greeshwanth:** I was thinking December 26.
+
+**Sanjai:** December 26 might be too late. We need to integrate everything before that.
+
+**Greeshwanth:** I can try December 24, but I'm not sure if I'll finish all the tests.
+
+**Vishwesh:** Let's keep December 26 as the final deadline for now. But please try to finish the critical tests by December 24.
+
+**Greeshwanth:** Yeah, that works.
+
+**Vishwesh:** Sanjai, what's happening with the OpenAI integration?
+
+**Sanjai:** The basic integration works. I'm using the OpenAI API to analyze customer feedback and generate summaries. But sometimes the response format changes, and that breaks the backend.
+
+**Parshini:** Can't we use structured output with Pydantic to fix that?
+
+**Sanjai:** Yeah, that's what I'm planning. I'll implement structured JSON output by December 23.
+
+**Vishwesh:** Good. Also, make sure the model handles empty feedback and invalid inputs.
+
+**Sanjai:** Sure, I'll include those cases.
+
+**Om:** Are we handling API failures? Like when the model times out or returns an error?
+
+**Sanjai:** Not properly yet. I was going to ask Greeshwanth to handle that.
+
+**Greeshwanth:** Wait, I thought you were handling OpenAI-related errors.
+
+**Vishwesh:** Okay, let's split it. Sanjai, you handle errors coming from OpenAI. Greeshwanth, you handle API validation and HTTP error responses.
+
+**Sanjai:** Fine. I'll finish the OpenAI error handling by December 24.
+
+**Greeshwanth:** I'll add API validation and proper error responses by December 25.
+
+**Vishwesh:** Great. Parshini, how's the frontend?
+
+**Parshini:** I've completed the basic dashboard layout. Users can upload feedback files, but the results page isn't connected to the backend yet.
+
+**Vishwesh:** When can you connect it?
+
+**Parshini:** I can start once Greeshwanth gives me the final API response structure.
+
+**Greeshwanth:** I can share that by December 23.
+
+**Parshini:** Then I'll complete the frontend integration by December 27.
+
+**Om:** December 27? We're planning to start end-to-end testing around that time.
+
+**Parshini:** I know, but I need at least three days after getting the API structure.
+
+**Vishwesh:** Okay, December 27 is fine. But try to get the upload functionality connected earlier.
+
+**Parshini:** I'll aim to connect the upload feature by December 25.
+
+**Vishwesh:** Om, what about the dataset?
+
+**Om:** I've cleaned most of the customer feedback dataset. Removed duplicate entries, handled missing ratings, and standardized the feedback text.
+
+**Vishwesh:** How many records do we have now?
+
+**Om:** Around 85,000 usable records. I still need to check whether the rating distribution is balanced.
+
+**Sanjai:** Are we planning to use all those records for testing?
+
+**Om:** Not all of them. I'll prepare a smaller evaluation dataset with different ratings and feedback categories.
+
+**Vishwesh:** When will that be ready?
+
+**Om:** December 24.
+
+**Vishwesh:** Okay, confirmed.
+
+**Parshini:** Can we also include negative feedback examples? The dashboard should display complaints separately.
+
+**Om:** Yeah, I'll include positive, neutral, and negative examples.
+
+**Sanjai:** Actually, that reminds me. We haven't finalized the sentiment classification categories.
+
+**Vishwesh:** I thought we agreed on positive, negative, and neutral.
+
+**Sanjai:** We did, but some feedback contains mixed opinions. For example, someone might like the product but complain about delivery.
+
+**Om:** We could introduce a fourth category called mixed.
+
+**Parshini:** That would affect the dashboard design because I'd need another category in the charts.
+
+**Vishwesh:** Hmm. Let's not change it immediately. Sanjai and Om, evaluate whether we need the mixed category and give us a recommendation by December 26.
+
+**Sanjai:** Sure.
+
+**Om:** Works for me.
+
+**Greeshwanth:** One question. Are we storing the analysis results in a database or just returning them through the API?
+
+**Vishwesh:** Initially, we planned to return the results directly.
+
+**Parshini:** But if users refresh the dashboard, they'll lose their previous results.
+
+**Greeshwanth:** Exactly. We could use SQLite for now.
+
+**Sanjai:** Or PostgreSQL if we want something more scalable.
+
+**Om:** PostgreSQL might be unnecessary for a small demo.
+
+**Vishwesh:** Let's keep the database decision pending. Greeshwanth, can you compare SQLite and PostgreSQL and explain which one fits our project better?
+
+**Greeshwanth:** Sure. I'll prepare a comparison by December 26.
+
+**Vishwesh:** Good. We won't implement a database until we decide.
+
+**Parshini:** Also, I need to know whether users should be able to download the analysis results.
+
+**Vishwesh:** Yes, exporting results would be useful.
+
+**Om:** CSV export would be easy to implement.
+
+**Parshini:** I can add a download button, but someone needs to prepare the export functionality.
+
+**Greeshwanth:** I could do it, but I'm already handling API testing and validation.
+
+**Sanjai:** Maybe Om can handle it since he's working with the dataset.
+
+**Om:** I can help, but I can't commit to developing the export API right now.
+
+**Vishwesh:** Alright, let's leave the export functionality unassigned for now. We'll decide after the critical features are completed.
+
+**Sanjai:** By the way, which OpenAI model are we using for the final demo?
+
+**Vishwesh:** We're currently using the configured OpenAI model, but we haven't compared alternatives.
+
+**Sanjai:** I think we should evaluate response quality, latency, and cost before finalizing.
+
+**Om:** We should also check how accurately it classifies negative feedback.
+
+**Vishwesh:** Agreed. Sanjai, can you prepare a model comparison report by December 27?
+
+**Sanjai:** I can, but I need Om's evaluation dataset first.
+
+**Om:** You'll have it by December 24.
+
+**Sanjai:** Then December 27 works.
+
+**Parshini:** What about the dashboard charts? Should I use bar charts or pie charts?
+
+**Vishwesh:** Use a bar chart for rating distribution and a pie chart for sentiment categories.
+
+**Parshini:** Okay. I'll finish the charts by December 28.
+
+**Om:** Just make sure the dashboard doesn't display incorrect percentages when there are missing values.
+
+**Parshini:** Good point. I'll handle that.
+
+**Greeshwanth:** We also need to discuss deployment. Are we running everything locally or deploying it somewhere?
+
+**Vishwesh:** For now, local deployment is enough for development, but we need a working demo environment.
+
+**Sanjai:** We could deploy the backend on Azure.
+
+**Om:** That might require additional setup and approvals.
+
+**Vishwesh:** Let's not commit to Azure yet. I'll check the available deployment options and update everyone by December 28.
+
+**Parshini:** If we're deploying remotely, I'll need the backend URL to configure the frontend.
+
+**Greeshwanth:** Yeah, and we'll need to configure CORS properly.
+
+**Vishwesh:** Exactly. We'll finalize those details once the deployment decision is made.
+
+**Om:** When are we starting integration testing?
+
+**Vishwesh:** I was thinking December 28.
+
+**Parshini:** That's too early if my dashboard charts are only finishing that day.
+
+**Greeshwanth:** We could start testing the API and upload functionality before the full dashboard is ready.
+
+**Sanjai:** That makes sense. We don't need every feature completed to begin testing.
+
+**Vishwesh:** Alright, let's split testing into two phases. Phase one will start on December 27 for the backend and upload functionality. Phase two will start on December 29 for the complete application.
+
+**Om:** Who's responsible for testing?
+
+**Vishwesh:** Om, can you lead testing using the evaluation dataset?
+
+**Om:** Yes, I can handle that.
+
+**Greeshwanth:** I'll support Om with backend issues.
+
+**Parshini:** And I'll fix frontend bugs identified during testing.
+
+**Vishwesh:** Perfect.
+
+**Sanjai:** We should also document the project architecture and API endpoints.
+
+**Vishwesh:** Agreed. Greeshwanth, can you prepare the API documentation?
+
+**Greeshwanth:** Sure, I'll finish it by December 28.
+
+**Parshini:** Who's writing the overall project documentation?
+
+**Om:** I thought Vishwesh was handling that.
+
+**Vishwesh:** I can prepare the main project documentation, but I'll need everyone to share their implementation details.
+
+**Sanjai:** I'll send the OpenAI integration details by December 27.
+
+**Greeshwanth:** I'll share the backend documentation by December 28.
+
+**Parshini:** I'll send the frontend screenshots and feature descriptions by December 29.
+
+**Om:** I'll share the dataset preparation and testing details by December 29.
+
+**Vishwesh:** Great. I'll combine everything and complete the project documentation by December 30.
+
+**Parshini:** When's the final presentation?
+
+**Vishwesh:** We're targeting January 2, but the review panel hasn't confirmed the date.
+
+**Sanjai:** Should we start preparing the presentation anyway?
+
+**Vishwesh:** Yes. I'll prepare the first version of the presentation by December 30.
+
+**Om:** Can we include a live demo?
+
+**Greeshwanth:** Only if the application is stable enough.
+
+**Parshini:** We should also prepare screenshots in case the live demo fails.
+
+**Vishwesh:** Good idea. Parshini, prepare backup screenshots by December 31.
+
+**Parshini:** Sure.
+
+**Sanjai:** What if the OpenAI API fails during the demo?
+
+**Om:** We could use saved example outputs as a backup.
+
+**Vishwesh:** That's sensible. Sanjai, prepare a few saved sample responses by December 31.
+
+**Sanjai:** Okay, confirmed.
+
+**Greeshwanth:** One more thing. Are we adding user authentication?
+
+**Parshini:** That would take extra time.
+
+**Om:** I don't think it's necessary for the initial demo.
+
+**Vishwesh:** Agreed. Authentication is out of scope for the current version. We can consider it later.
+
+**Sanjai:** What about supporting multiple languages?
+
+**Vishwesh:** That's another possible future enhancement. No need to implement it now.
+
+**Om:** Alright, I think we've covered most things.
+
+**Vishwesh:** Before we finish, let's quickly review the important deadlines.
+
+**Vishwesh:** Greeshwanth, API response structure by December 23, validation by December 25, testing by December 26, database comparison by December 26, and API documentation by December 28.
+
+**Greeshwanth:** Correct.
+
+**Vishwesh:** Sanjai, structured output by December 23, error handling by December 24, model comparison by December 27, and backup sample responses by December 31.
+
+**Sanjai:** Yes, that's correct.
+
+**Vishwesh:** Parshini, upload integration by December 25, frontend integration by December 27, dashboard charts by December 28, and backup screenshots by December 31.
+
+**Parshini:** Yes, assuming the backend API structure is ready on time.
+
+**Vishwesh:** Om, evaluation dataset by December 24, sentiment category recommendation with Sanjai by December 26, and lead integration testing starting December 27.
+
+**Om:** Confirmed.
+
+**Vishwesh:** I'll handle the deployment evaluation by December 28, the project documentation and initial presentation by December 30, and coordination for the final review.
+
+**Greeshwanth:** What about the export functionality?
+
+**Vishwesh:** Still pending. We haven't assigned an owner.
+
+**Parshini:** And the database?
+
+**Vishwesh:** Also pending until we review Greeshwanth's comparison.
+
+**Sanjai:** The final presentation date is still January 2?
+
+**Vishwesh:** Tentatively, yes. We're waiting for confirmation.
+
+**Om:** When's our next meeting?
+
+**Vishwesh:** Let's meet again on December 26 to review the critical tasks and identify any blockers.
+
+**Parshini:** What time?
+
+**Vishwesh:** Let's say 3 PM.
+
+**Greeshwanth:** Works for me.
+
+**Sanjai:** Same here.
+
+**Om:** Yeah, that's fine.
+
+**Vishwesh:** Perfect. Please update the team if anything gets delayed. Thanks, everyone!

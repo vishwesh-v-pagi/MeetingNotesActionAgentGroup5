@@ -1,0 +1,203 @@
+{
+    "action_items": [
+        {
+            "task": "Finish testing the feedback analysis API.",
+            "owner": "Greeshwanth",
+            "deadline": "December 26",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Try to finish the critical API tests.",
+            "owner": "Greeshwanth",
+            "deadline": "December 24",
+            "status": "Tentative",
+            "dependency": null
+        },
+        {
+            "task": "Share the final API response structure with Parshini.",
+            "owner": "Greeshwanth",
+            "deadline": "December 23",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Add API validation and proper HTTP error responses.",
+            "owner": "Greeshwanth",
+            "deadline": "December 25",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Compare SQLite and PostgreSQL and recommend which fits the project.",
+            "owner": "Greeshwanth",
+            "deadline": "December 26",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Prepare API documentation and share backend implementation details.",
+            "owner": "Greeshwanth",
+            "deadline": "December 28",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Support Om with backend issues identified during testing.",
+            "owner": "Greeshwanth",
+            "deadline": null,
+            "status": "Confirmed",
+            "dependency": "Issues identified during integration testing."
+        },
+        {
+            "task": "Implement structured JSON output, including handling empty feedback and invalid inputs.",
+            "owner": "Sanjai",
+            "deadline": "December 23",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Handle errors originating from OpenAI.",
+            "owner": "Sanjai",
+            "deadline": "December 24",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Prepare a model comparison report covering response quality, latency, cost, and negative-feedback classification accuracy.",
+            "owner": "Sanjai",
+            "deadline": "December 27",
+            "status": "Confirmed",
+            "dependency": "Om's evaluation dataset, due December 24."
+        },
+        {
+            "task": "Send OpenAI integration details for the project documentation.",
+            "owner": "Sanjai",
+            "deadline": "December 27",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Prepare saved sample responses as a backup in case the OpenAI API fails during the demo.",
+            "owner": "Sanjai",
+            "deadline": "December 31",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Work with Om to evaluate whether sentiment classification needs a mixed category and provide a recommendation.",
+            "owner": "Sanjai and Om",
+            "deadline": "December 26",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Connect the frontend to the backend results API.",
+            "owner": "Parshini",
+            "deadline": "December 27",
+            "status": "Confirmed",
+            "dependency": "Greeshwanth provides the final API response structure by December 23."
+        },
+        {
+            "task": "Aim to connect the upload functionality earlier.",
+            "owner": "Parshini",
+            "deadline": "December 25",
+            "status": "Tentative",
+            "dependency": "Backend API availability."
+        },
+        {
+            "task": "Complete dashboard charts using a bar chart for rating distribution and a pie chart for sentiment categories; account for missing values when calculating percentages.",
+            "owner": "Parshini",
+            "deadline": "December 28",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Fix frontend bugs identified during testing.",
+            "owner": "Parshini",
+            "deadline": null,
+            "status": "Confirmed",
+            "dependency": "Frontend bugs identified during testing."
+        },
+        {
+            "task": "Provide frontend screenshots and feature descriptions for the project documentation.",
+            "owner": "Parshini",
+            "deadline": "December 29",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Prepare backup screenshots for the presentation in case the live demo fails.",
+            "owner": "Parshini",
+            "deadline": "December 31",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Check whether the rating distribution is balanced.",
+            "owner": "Om",
+            "deadline": null,
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Prepare a smaller evaluation dataset with varied ratings and feedback categories, including positive, neutral, and negative examples.",
+            "owner": "Om",
+            "deadline": "December 24",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Lead integration testing using the evaluation dataset: phase one for the backend and upload functionality, then phase two for the complete application.",
+            "owner": "Om",
+            "deadline": "Phase one starts December 27; phase two starts December 29",
+            "status": "Confirmed",
+            "dependency": "The evaluation dataset; phase one also requires the backend and upload functionality to be available, and phase two requires the complete application."
+        },
+        {
+            "task": "Share dataset preparation and testing details for the project documentation.",
+            "owner": "Om",
+            "deadline": "December 29",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Evaluate available deployment options and update the team.",
+            "owner": "Vishwesh",
+            "deadline": "December 28",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Combine the team's implementation details into the main project documentation.",
+            "owner": "Vishwesh",
+            "deadline": "December 30",
+            "status": "Confirmed",
+            "dependency": "Implementation details from Sanjai, Greeshwanth, Parshini, and Om."
+        },
+        {
+            "task": "Prepare the first version of the presentation.",
+            "owner": "Vishwesh",
+            "deadline": "December 30",
+            "status": "Confirmed",
+            "dependency": null
+        },
+        {
+            "task": "Coordinate the final review.",
+            "owner": "Vishwesh",
+            "deadline": null,
+            "status": "Confirmed",
+            "dependency": null
+        }
+    ],
+    "pending_decisions": [
+        "Choose the sentiment categories after Sanjai and Om recommend whether to add a mixed category by December 26.",
+        "Decide whether to use SQLite, PostgreSQL, or no database, after reviewing Greeshwanth's comparison. No database implementation is approved before that decision.",
+        "Decide whether to add CSV export functionality and assign an owner; it is currently unassigned.",
+        "Decide on a deployment environment after Vishwesh reports on available options. Azure was suggested but not approved; backend URL and CORS details depend on this decision.",
+        "Confirm the final presentation/review date. January 2 is only a tentative target.",
+        "Decide which OpenAI model to use for the final demo after reviewing the model comparison.",
+        "Decide whether to include a live demo based on application stability."
+    ],
+    "meeting_summary": "The team reviewed project work and agreed on deadlines for backend testing and validation, OpenAI integration, frontend integration, dataset preparation, documentation, and demo preparation. Integration testing will begin in two phases: backend and upload testing on December 27, followed by testing of the complete application on December 29, led by Om. Several decisions remain open, including sentiment categories, database and deployment choices, export ownership, the final model, whether to use a live demo, and the final review date. Authentication and multiple-language support are out of scope for the current version."
+}

@@ -1,1 +1,3 @@
-langchain-ollama
+httpx
+python-dotenv
+langchain-openai
